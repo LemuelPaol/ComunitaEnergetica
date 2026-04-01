@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.Utente.ImpiantiController">
+   <children>
+      <Label layoutX="-3.0" layoutY="-10.0" text="I MIEI IMPIANTI" textFill="#1db207">
+         <font>
+            <Font size="38.0" />
+         </font>
+      </Label>
+      <Label layoutX="-1.0" layoutY="43.0" prefHeight="47.0" prefWidth="850.0" text="In questa schermata è possibile consultare tutti i propri impianti associati con il loro stato della batteria e con la loro percentuale di auto-consumo di energia." wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tabellaImpianti" layoutX="60.0" layoutY="110.0" prefHeight="533.0" prefWidth="730.0">
+        <columns>
+          <TableColumn fx:id="idTableColumn" prefWidth="75.0" text="ID" />
+            <TableColumn fx:id="immagineTableColumn" prefWidth="60.0" />
+          <TableColumn fx:id="tipoImpiantoTableColumn" prefWidth="250.0" text="Tipo impianto" />
+            <TableColumn fx:id="batteriaTableColumn" prefWidth="160.0" text="Stato batteria" />
+            <TableColumn fx:id="percentualeTableColumn" prefWidth="180.0" text="Perc. auto-consumo" />
+        </columns>
+      </TableView>
+      <ImageView fitHeight="38.0" fitWidth="38.0" layoutX="811.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/aggiungi.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+   </children>
+</AnchorPane>

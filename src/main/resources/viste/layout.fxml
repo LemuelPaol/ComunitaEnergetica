@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1136.0" style="-fx-background-color: ffffff;" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.LayoutController">
+   <left>
+      <BorderPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <left>
+            <VBox fx:id="menuBar" prefHeight="700.0" prefWidth="257.0" styleClass="vbox" stylesheets="@menuBar.css" BorderPane.alignment="CENTER" />
+         </left>
+         <bottom>
+            <AnchorPane prefHeight="195.0" prefWidth="257.0" styleClass="anchorpane" stylesheets="@menuBar.css" BorderPane.alignment="CENTER">
+               <children>
+                  <Label fx:id="tipoMembro" layoutX="34.0" layoutY="124.0" prefHeight="29.0" prefWidth="172.0" styleClass="tipoMembro" stylesheets="@menuBar.css" text="tipoMembro" />
+                  <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="21.0" layoutY="143.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../immagini/profilo.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fx:id="uscita" fitHeight="25.0" fitWidth="25.0" layoutX="214.0" layoutY="148.0" onMouseClicked="#uscitaAction" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../immagini/uscita.png" />
+                     </image>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+         </bottom>
+      </BorderPane>
+   </left>
+</BorderPane>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.DashboardController">
+   <children>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="325.0" layoutY="83.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/helloVariante.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="saluto" alignment="CENTER" layoutX="179.0" layoutY="170.0" prefHeight="31.0" prefWidth="492.0" text="Benvenuto, [Membro]!" textAlignment="CENTER">
+         <font>
+            <Font size="26.0" />
+         </font></Label>
+      <Label fx:id="nomeCER" alignment="CENTER" layoutX="250.0" layoutY="216.0" prefHeight="20.0" prefWidth="350.0" text="[NOME COMUNITÀ]" textAlignment="CENTER" textFill="GREY" visible="false">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="impiantiImmagine" fitHeight="63.0" fitWidth="63.0" layoutX="51.0" layoutY="353.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../immagini/continua.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="indicazioneImpianti" alignment="CENTER" layoutX="125.0" layoutY="363.0" prefHeight="44.0" prefWidth="256.0" text="TUTTI GLI IMPIANTI FUNZIONANO CORRETTAMENTE" textAlignment="CENTER" textFill="#1db207" visible="false" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="consumoCERImmagine" fitHeight="50.0" fitWidth="77.0" layoutX="480.0" layoutY="362.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../immagini/cerOK.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="indicazioneConsumoCER" layoutX="562.0" layoutY="353.0" prefHeight="63.0" prefWidth="212.0" text="[LA/LE] COMUNITÀ STANNO CONSUMANDO ENERGIA CORRETTAMENTE" textAlignment="CENTER" textFill="#7f7f7f" visible="false" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="cerImmagine" fitHeight="63.0" fitWidth="63.0" layoutX="296.0" layoutY="496.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../immagini/numeroMembri.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="primaIndicazioneCER" layoutX="405.0" layoutY="476.0" text="STAI GESTENDO" textFill="#0648e1" visible="false">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="numeroCER" layoutX="453.0" layoutY="496.0" text="0" textFill="#0648e1" visible="false">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Label>
+      <Label fx:id="secondaIndicazioneCER" layoutX="367.0" layoutY="545.0" text="COMUNITÀ ENERGETICHE" textFill="#0648e1" visible="false">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="consumoImmagine" fitHeight="80.0" fitWidth="80.0" layoutX="84.0" layoutY="457.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../immagini/consumo.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="indicazioneConsumo" alignment="CENTER" layoutX="186.0" layoutY="451.0" prefHeight="50.0" prefWidth="177.0" text="CONSUMO COMUNITÀ ENERGETICA" textAlignment="CENTER" textFill="#006aff" visible="false" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="consumo" alignment="CENTER" layoutX="160.0" layoutY="498.0" prefHeight="50.0" prefWidth="228.0" text="0.0 kWh" textAlignment="CENTER" textFill="#006aff" visible="false">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="produzioneImmagine" fitHeight="80.0" fitWidth="80.0" layoutX="474.0" layoutY="457.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../immagini/produzione.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="indicazioneProduzione" alignment="CENTER" layoutX="553.0" layoutY="451.0" prefHeight="50.0" prefWidth="200.0" text="PRODUZIONE COMUNITÀ ENERGETICA" textAlignment="CENTER" textFill="#f88d8d" visible="false" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="produzione" alignment="CENTER" layoutX="539.0" layoutY="498.0" prefHeight="50.0" prefWidth="228.0" text="0.0 kWh" textAlignment="CENTER" textFill="#f88d8d" visible="false">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

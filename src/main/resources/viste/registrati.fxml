@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.RegistrazioneController">
+   <children>
+      <Label layoutX="26.0" layoutY="78.0" text="Per registrarti, compila i seguenti campi.">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="registrazioneNome" layoutX="27.0" layoutY="118.0" prefHeight="37.0" prefWidth="327.0" promptText="Inserisci il nome" />
+      <TextField fx:id="registrazioneCognome" layoutX="28.0" layoutY="163.0" prefHeight="37.0" prefWidth="327.0" promptText="Inserisci il cognome" />
+      <TextField fx:id="registrazioneNomeUtente" layoutX="28.0" layoutY="256.0" prefHeight="37.0" prefWidth="327.0" promptText="Inserisci il nome utente">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </TextField>
+      <PasswordField fx:id="registrazionePassword" layoutX="28.0" layoutY="302.0" prefHeight="37.0" prefWidth="327.0" promptText="Inserisci la password" />
+      <ImageView fx:id="continua" fitHeight="70.0" fitWidth="70.0" layoutX="155.0" layoutY="385.0" onMouseClicked="#continuaAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/continua.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="157.0" layoutY="458.0" text="Continua">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="214.0" fitWidth="274.0" layoutX="440.0" layoutY="140.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/simboli.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="73.0" layoutY="18.0" text="REGISTRATI" textFill="#1db207">
+         <font>
+            <Font size="44.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="indietro" fitHeight="37.0" fitWidth="27.0" layoutX="29.0" layoutY="27.0" onMouseClicked="#indietroAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/indietro.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label fx:id="registrazioneErrataLabel" alignment="CENTER" layoutX="29.0" layoutY="345.0" prefHeight="37.0" prefWidth="327.0" textAlignment="CENTER" textFill="RED" visible="false" wrapText="true" />
+      <ComboBox fx:id="registrazioneTipoUtente" layoutX="28.0" layoutY="209.0" prefHeight="37.0" prefWidth="327.0" promptText="Sei un privato o un'impresa?" />
+   </children>
+</AnchorPane>

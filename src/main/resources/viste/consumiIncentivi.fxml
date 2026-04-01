@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.Amministratore.ConsumiIncentiviController">
+   <children>
+      <Label layoutX="-3.0" layoutY="-10.0" text="INCENTIVI E CONSUMI" textFill="#1db207">
+         <font>
+            <Font size="38.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="selezioneCER" layoutX="475.0" prefHeight="37.0" prefWidth="327.0" promptText="Scegli una comunità" />
+      <ImageView fx:id="cerca" fitHeight="40.0" fitWidth="40.0" layoutX="811.0" onMouseClicked="#cercaAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/cerca.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <TableView fx:id="tabellaIncentivi" layoutX="42.0" layoutY="127.0" prefHeight="500.0" prefWidth="365.0" visible="false">
+        <columns>
+          <TableColumn fx:id="dataIncentivoTableColumn" prefWidth="180.0" text="Data" />
+          <TableColumn fx:id="importoIncentivoTableColumn" prefWidth="180.0" text="Importo incentivo" />
+        </columns>
+      </TableView>
+      <TableView fx:id="tabellaConsumi" layoutX="444.0" layoutY="127.0" prefHeight="500.0" prefWidth="365.0" visible="false">
+         <columns>
+            <TableColumn fx:id="dataConsumoTableColumn" prefWidth="180.0" text="Data" />
+            <TableColumn fx:id="importoConsumoTableColumn" prefWidth="180.0" text="Importo consumo" />
+         </columns>
+      </TableView>
+      <ImageView fx:id="grafico" fitHeight="257.0" fitWidth="272.0" layoutX="342.0" layoutY="160.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/grafico.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="indicazione" alignment="TOP_CENTER" layoutX="231.0" layoutY="437.0" prefHeight="69.0" prefWidth="389.0" text="Per visualizzare gli incentivi e i consumi di una determinata comunità, seleziona quella che ti interessa dal menù a cascata in alto a destra." textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

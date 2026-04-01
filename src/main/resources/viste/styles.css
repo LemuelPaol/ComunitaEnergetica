@@ -1,0 +1,191 @@
+/* 
+   File CSS dedicato allo stile dei componenti grafici di tutte le viste.
+
+   Scritto da:
+   1) Davide Rossi.
+   2) Lemuel Paolini. 
+*/
+
+
+
+
+/* 1. Import del font di terze parti. */
+@import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@700&display=swap');
+
+
+/* 2. Testo di benvenuto (vista "benvenuto.fxml"). */
+.testoBenvenuto {
+    -fx-font-family: 'Lato', sans-serif;
+    font-family: 'Lato', sans-serif;
+    
+    /* Consente di applicare il grassetto. */
+    -fx-font-weight: 700; 
+    font-weight: 700;
+
+    -fx-font-size: 60px;
+    font-size: 60px;
+}
+
+
+/* 3. Label. */
+.label {
+    -fx-font-family: 'Lato', sans-serif;
+    font-family: 'Lato', sans-serif;
+
+    /* Consente di applicare il grassetto. */
+    -fx-font-weight: 700;
+    font-weight: 700;
+}
+
+
+/* 4. Casella di testo semplice / casella di digitazione della password. */
+.text-field {
+    -fx-font-family: 'Lato', sans-serif;
+    font-family: 'Lato', sans-serif;
+
+    -fx-background-color: #f1eff0;
+    background-color: #f1eff0;
+
+    -fx-background-radius: 10;
+
+    -fx-font-size: 16px;
+    font-size: 16px;
+
+    -fx-highlight-fill: #1db207;
+}
+
+
+/* 5. ComboBox. */
+.combo-box {
+    -fx-font-family: 'Lato', sans-serif;
+    font-family: 'Lato', sans-serif;
+
+    -fx-background-color: #f1eff0;
+    background-color: #f1eff0;
+    
+    -fx-background-radius: 10;
+
+    -fx-font-size: 16px;
+    font-size: 16px;
+}
+
+.combo-box-popup .list-view .list-cell:filled:hover {
+    -fx-background-color: #1db207;
+    background-color: #1db207;
+}
+
+.combo-box-popup .list-view .list-cell:filled:selected{
+    -fx-background-color: #1db207;
+    background-color: #1db207;
+}
+
+
+/* 6. TableView. */
+.table-view {
+	-fx-border-color: transparent;
+    border-color: transparent;
+
+	-fx-background-color: transparent;
+    background-color: transparent;
+}
+
+.table-view .column-header {
+    -fx-background-color: #daf5d6;
+    background-color: #daf5d6;
+
+    -fx-font-size: 18px;
+    font-size: 18px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #1db207;
+}
+
+.table-view .table-cell{
+    -fx-font-family: 'Lato', sans-serif;
+    font-family: 'Lato', sans-serif;
+
+    -fx-font-size: 16px;
+    font-size: 16px;
+
+    -fx-font-weight: 700;
+    font-weight: 700;
+
+    -fx-border-color: transparent;
+    border-color: transparent;
+
+    -fx-alignment: CENTER;
+}
+
+.table-view .button {
+    -fx-background-color: #1db207;
+    background-color: #1db207;
+
+    -fx-background-radius: 10;
+
+    -fx-text-fill: #ffffff;
+}
+
+.table-row-cell:odd{
+    -fx-background-color: #ffffff;
+    background-color: #ffffff;
+}
+
+.table-row-cell:even{
+    -fx-background-color: #ffffff;
+    background-color: #ffffff;
+
+}
+
+.table-row-cell:filled:selected {
+    -fx-background: -fx-control-inner-background;
+    background: -fx-control-inner-background;
+
+    -fx-background-color: -fx-table-cell-border-color, -fx-background;
+    background-color: -fx-table-cell-border-color, -fx-background;
+
+    -fx-background-insets: 0, 0 0 1 0;
+
+    -fx-table-cell-border-color: derive(-fx-color, 5%);
+}
+    
+.table-row-cell:odd:filled:selected {
+    -fx-background: -fx-control-inner-background-alt;
+    background: -fx-control-inner-background-alt;
+}
+
+
+/* 7. TextArea. */
+.text-area {
+    -fx-font-family: 'Lato', sans-serif;
+    font-family: 'Lato', sans-serif;
+
+    -fx-font-size: 16px;
+    font-size: 16px;
+
+    -fx-focus-color: transparent;
+
+    -fx-text-box-border: transparent;
+
+    -fx-background-radius: 10;
+
+    -fx-border-radius: 10;
+    border-radius: 10;
+
+    -fx-border-width: 4;
+    border-width: 4;
+
+    -fx-border-color: #f1eff0;
+    border-color: #f1eff0;
+
+    -fx-highlight-fill: #1db207;
+}
+
+.text-area .content{
+    -fx-background-color: #f1eff0;
+    background-color: #f1eff0;
+    
+    -fx-border-color: #f1eff0;
+    border-color: #f1eff0;
+}

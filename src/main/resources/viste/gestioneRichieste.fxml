@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.Amministratore.GestioneRichiesteController">
+   <children>
+      <Label fx:id="nomeVista" layoutX="40.0" layoutY="-1.0" text="TUTTE LE RICHIESTE DELLA CER [CER]" textFill="#1db207">
+         <font>
+            <Font size="32.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="indietro" fitHeight="37.0" fitWidth="27.0" onMouseClicked="#indietroAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/indietro.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="22.0" layoutY="50.0" prefHeight="48.0" prefWidth="819.0" text="In questa schermata è possibile visionare tutte le richieste ricevute, con possibilità di accettare o rifiutare una richiesta." wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tabellaRichieste" layoutX="23.0" layoutY="109.0" prefHeight="538.0" prefWidth="807.0">
+        <columns>
+          <TableColumn fx:id="idTableColumn" prefWidth="70.0" text="ID" />
+          <TableColumn fx:id="tipoRichiestaTableColumn" prefWidth="215.0" text="Tipo richiesta" />
+            <TableColumn fx:id="mittenteTableColumn" prefWidth="215.0" text="Mittente" />
+            <TableColumn fx:id="rifiutaTableColumn" prefWidth="110.0" text="Rifiuta" />
+            <TableColumn fx:id="accettaTableColumn" prefWidth="191.0" text="Accetta/Rispondi" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

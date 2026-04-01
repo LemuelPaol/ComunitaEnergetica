@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.Amministratore.AddEditMembroCERController">
+   <children>
+      <Label fx:id="nomeVista" layoutX="41.0" layoutY="-6.0" text="AGGIUNGI MEMBRO A QUESTA CER" textFill="#1db207">
+         <font>
+            <Font size="38.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="indietro" fitHeight="37.0" fitWidth="27.0" layoutX="1.0" onMouseClicked="#indietroAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/indietro.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label fx:id="indicazione" alignment="CENTER" layoutX="24.0" layoutY="104.0" prefHeight="120.0" prefWidth="437.0" text="In questa schermata hai la possibilità di aggiungere un membro a questa comunità. Per iniziare, scegli nel menù a cascata il membro da aggiungere e digita nel campo successivo un limite di consumo da assegnare a tale membro." wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="limiteConsumo" layoutX="24.0" layoutY="327.0" prefHeight="37.0" prefWidth="437.0" promptText="Inserisci un limite di consumo (espresso in valori decimali)" />
+      <ComboBox fx:id="membro" layoutX="24.0" layoutY="262.0" prefHeight="37.0" prefWidth="437.0" promptText="Seleziona un membro" />
+      <Label alignment="CENTER" layoutX="24.0" layoutY="400.0" prefHeight="47.0" prefWidth="400.0" text="Una volta che hai finito, conferma il tutto premendo il pulsante qui sotto." wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="continua" fitHeight="70.0" fitWidth="70.0" layoutX="189.0" layoutY="469.0" onMouseClicked="#continuaAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/continua.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="191.0" layoutY="542.0" text="Continua">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="278.0" fitWidth="267.0" layoutX="565.0" layoutY="160.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/adesioneMembroCER.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

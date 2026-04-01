@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.Amministratore.RispondiRichiestaController">
+   <children>
+      <Label layoutX="41.0" layoutY="-6.0" text="RISPONDI ALLA RICHIESTA RICEVUTA" textFill="#1db207">
+         <font>
+            <Font size="38.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="indietro" fitHeight="37.0" fitWidth="27.0" layoutX="1.0" onMouseClicked="#indietroAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/indietro.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <ImageView fx:id="continua" fitHeight="70.0" fitWidth="70.0" layoutX="385.0" layoutY="536.0" onMouseClicked="#continuaAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/continua.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="387.0" layoutY="609.0" text="Continua">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="indicazione" layoutX="42.0" layoutY="61.0" text="Il membro [Nome e cognome del membro utente] ti ha inviato questa richiesta:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="domanda" alignment="TOP_LEFT" layoutX="42.0" layoutY="94.0" prefHeight="137.0" prefWidth="756.0" wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="42.0" layoutY="255.0" text="Scrivi qui in basso la tua risposta:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="risposta" layoutX="42.0" layoutY="286.0" prefHeight="180.0" prefWidth="756.0" promptText="Scrivi qui dentro la tua risposta" />
+      <Label layoutX="42.0" layoutY="491.0" text="Quando sei pronto/a per l'invio, premi il pulsante qui in basso.">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

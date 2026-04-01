@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.Utente.AderisciCERController">
+   <children>
+      <Label fx:id="nomeVista" layoutX="41.0" layoutY="-6.0" text="ADERISCI AD UNA CER" textFill="#1db207">
+         <font>
+            <Font size="38.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="indietro" fitHeight="37.0" fitWidth="27.0" layoutX="1.0" onMouseClicked="#indietroAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/indietro.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="20.0" layoutY="161.0" prefHeight="47.0" prefWidth="450.0" text="Per aderire ad una comunità energetica, basta che selezioni dal menù a cascata quella di proprio interesse." wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="listaCER" layoutX="20.0" layoutY="268.0" prefHeight="37.0" prefWidth="450.0" promptText="Scegli la comunità a cui aderire" />
+      <Label layoutX="20.0" layoutY="354.0" prefHeight="47.0" prefWidth="450.0" text="Una volta che hai finito, conferma premendo il pulsante qui sotto." wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="continua" fitHeight="70.0" fitWidth="70.0" layoutX="196.0" layoutY="449.0" onMouseClicked="#continuaAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/continua.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="198.0" layoutY="522.0" text="Continua">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="194.0" fitWidth="187.0" layoutX="601.0" layoutY="148.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/adesioneMembroCER.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="524.0" layoutY="351.0" prefHeight="47.0" prefWidth="318.0" text="Quando l'amministratore della comunità di interesse accoglierà la tua richiesta, potrai:" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="405.0" prefHeight="47.0" prefWidth="318.0" text="1. Iniziare a condividere l'energia che produci con il resto della comunità;" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="458.0" prefHeight="47.0" prefWidth="318.0" text="2. Avrai accesso a numerosi vantaggi (punti e premi);" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="516.0" prefHeight="14.0" prefWidth="318.0" text="E molto altro ancora..." wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

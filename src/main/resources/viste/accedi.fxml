@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.comunitaenergetica.controller.AccediController">
+   <children>
+      <ImageView fitHeight="113.0" fitWidth="249.0" layoutX="414.0" layoutY="174.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/hello.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="63.0" layoutY="8.0" text="ACCEDI" textFill="#1db207">
+         <font>
+            <Font size="44.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="indietro" fitHeight="37.0" fitWidth="27.0" layoutX="19.0" layoutY="17.0" onMouseClicked="#indietroAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/indietro.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="39.0" layoutY="112.0" text="Ciao!" textFill="#1db207">
+         <font>
+            <Font size="34.0" />
+         </font>
+      </Label>
+      <Label layoutX="39.0" layoutY="149.0" prefHeight="55.0" prefWidth="273.0" text="Per effettuare l'accesso, digita le tue credenziali." wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="accessoNomeUtente" layoutX="39.0" layoutY="208.0" prefHeight="37.0" prefWidth="327.0" promptText="Inserisci il nome utente" />
+      <PasswordField fx:id="accessoPassword" layoutX="39.0" layoutY="256.0" prefHeight="37.0" prefWidth="327.0" promptText="Inserisci la password" />
+      <ImageView fx:id="continua" fitHeight="70.0" fitWidth="70.0" layoutX="168.0" layoutY="336.0" onMouseClicked="#continuaAction" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/continua.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="170.0" layoutY="409.0" text="Continua">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="accessoErratoLabel" alignment="CENTER" layoutX="39.0" layoutY="304.0" prefHeight="17.0" prefWidth="327.0" text="Nome utente e/o password errati." textFill="RED" visible="false" />
+   </children>
+</AnchorPane>
